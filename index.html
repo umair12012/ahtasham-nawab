@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ahtesham Nawab | Web Developer Portfolio</title>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+                  url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExendpeTU0ZGdkdWNocHlteGRzeGEwZ3RibGZqaDVqNjQ5cWF6aDhpYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7FrOU9tPbgAZtxV5mb/giphy.gif') center/cover no-repeat;
+      color: white;
+    }
+
+    .navbar {
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(8px);
+    }
+
+    .navbar-nav .nav-link {
+      color: white;
+    }
+
+    .hero-content {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero-box {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 700px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    }
+
+    .hero-box img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #0d6efd;
+      margin-bottom: 20px;
+      transition: 0.4s ease-in-out;
+    }
+
+    .hero-box img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 15px #0d6efd;
+    }
+
+    #typed-name {
+      font-size: 2.8rem;
+      font-weight: bold;
+      color: #0d6efd;
+    }
+
+    #typed-role {
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 1.2em;
+      background-color: #0d6efd;
+      margin-left: 2px;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .social-icons a {
+      font-size: 1.5rem;
+      margin: 10px;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #0d6efd;
+      transform: scale(1.2);
+    }
+
+    section {
+      padding: 60px 15px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .skill-icon {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      color: white;
+    }
+
+    footer {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    #contact {
+      max-width: 700px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.2);
+    }
+
+    #contact input, #contact textarea {
+      background: transparent;
+      border: 1px solid #0d6efd;
+      color: #fff;
+    }
+
+    #contact input:focus, #contact textarea:focus {
+      box-shadow: 0 0 10px #0d6efd;
+    }
+
+    .form-label {
+      color: #fff;
+    }
+
+    .toast-container {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 9999;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#">Ahtesham</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="Ahtesham-Nawab-Resume.pdf" download>Resume</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-content" id="hero">
+  <div class="hero-box">
+    <img src="WhatsApp_Image_2025-05-25_at_6.37.54_PM-removebg-preview.png" alt="Ahtesham Nawab">
+    <h1><span id="typed-name"></span></h1>
+    <p id="typed-role"></p>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/ahtesham-nawab-467409241" target="_blank"><i class="bi bi-linkedin"></i></a>
+      <a href="https://www.instagram.com/ahtesham5538" target="_blank"><i class="bi bi-instagram"></i></a>
+    </div>
+    <a href="Ahtesham-Nawab-Resume.pdf" download class="btn btn-outline-primary mt-3">Download Resume</a>
+  </div>
+</section>
+
+<section id="about" data-aos="fade-up">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p class="text-center">I’m Ahtesham Nawab, a passionate web developer with 4 months of experience at AG Consultancy Office in PHP Coordination and AngularJS. I hold a 3-Year Software Diploma from APTECH and I’m currently enrolled in Saylani’s 1-Year Web & App Development course. Available for freelance projects and collaborations.</p>
+  </div>
+</section>
+
+<section id="skills" data-aos="fade-up">
+  <div class="container text-center">
+    <h2 class="section-title">Skills</h2>
+    <div class="row">
+      <div class="col-4 col-md-2"><i class="bi bi-filetype-html skill-icon text-danger"></i><p>HTML</p></div>
+      <div class="col-4 col-md-2"><i class="bi bi-filetype-css skill-icon text-primary"></i><p>CSS</p></div>
+      <div class="col-4 col-md-2"><i class="bi bi-filetype-js skill-icon text-warning"></i><p>JavaScript</p></div>
+      <div class="col-4 col-md-2"><i class="bi bi-cloud-upload-fill skill-icon text-warning"></i><p>Firebase</p></div>
+      <div class="col-4 col-md-2"><i class="bi bi-graph-up-arrow skill-icon text-info"></i><p>SEO</p></div>
+      <div class="col-4 col-md-2"><i class="bi bi-robot skill-icon text-light"></i><p>Chatbot</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" data-aos="fade-up">
+  <div class="container">
+    <h2 class="section-title text-center">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="project-card">
+          <h5>Mobile Shop (Firebase)</h5>
+          <p>Mobile e-commerce project with admin panel, dynamic products, cart & WhatsApp ordering.</p>
+          <a href="https://naveed-5ef26shop.web.app/" target="_blank" class="btn btn-outline-primary">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-aos="fade-up">
+  <h2 class="text-center mb-4 fw-bold">Get In Touch</h2>
+  <form onsubmit="submitForm(event)" id="contact">
+    <div class="mb-3">
+      <label for="contactName" class="form-label">Your Name</label>
+      <input type="text" class="form-control" id="contactName" required />
+    </div>
+    <div class="mb-3">
+      <label for="contactEmail" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="contactEmail" required />
+    </div>
+    <div class="mb-3">
+      <label for="contactMessage" class="form-label">Message</label>
+      <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <div class="contact-info">
+    <p>Email: <a href="mailto:ahtesham.an12@gmail.com" style="color:#0d6efd;">ahtesham.an12@gmail.com</a></p>
+    <p>Phone: +92 3162509438</p>
+    <p>Location: Karachi, Pakistan</p>
+  </div>
+  <div class="social-icons">
+    <a href="https://www.linkedin.com/in/ahtesham-nawab-467409241" target="_blank"><i class="bi bi-linkedin"></i></a>
+    <a href="https://www.instagram.com/ahtesham5538" target="_blank"><i class="bi bi-instagram"></i></a>
+  </div>
+  <p class="mt-2">&copy; 2025 Ahtesham Nawab. All rights reserved.</p>
+</footer>
+
+<!-- Toast -->
+<div class="toast-container position-fixed top-0 end-0 p-3">
+  <div id="successToast" class="toast align-items-center text-bg-success border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body">Message sent successfully!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+  const nameText = "Ahtesham Nawab";
+  const roleTexts = ["Web Developer", "PHP Coordinator", "AngularJS Learner"];
+  const nameElem = document.getElementById("typed-name");
+  const roleElem = document.getElementById("typed-role");
+  let nameIndex = 0, roleIndex = 0, charIndex = 0, isDeleting = false;
+
+  function typeName() {
+    if (nameIndex < nameText.length) {
+      nameElem.textContent += nameText.charAt(nameIndex);
+      nameIndex++;
+      setTimeout(typeName, 120);
+    } else {
+      setTimeout(typeRole, 500);
+    }
+  }
+
+  function typeRole() {
+    const currentText = roleTexts[roleIndex];
+    if (!isDeleting && charIndex <= currentText.length) {
+      roleElem.innerHTML = currentText.substring(0, charIndex) + '<span class="cursor"></span>';
+      charIndex++;
+      setTimeout(typeRole, 100);
+    } else if (isDeleting && charIndex > 0) {
+      roleElem.innerHTML = currentText.substring(0, charIndex) + '<span class="cursor"></span>';
+      charIndex--;
+      setTimeout(typeRole, 60);
+    } else {
+      isDeleting = !isDeleting;
+      if (!isDeleting) roleIndex = (roleIndex + 1) % roleTexts.length;
+      setTimeout(typeRole, 700);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", typeName);
+
+  function submitForm(e) {
+    e.preventDefault();
+    document.getElementById("contactName").value = "";
+    document.getElementById("contactEmail").value = "";
+    document.getElementById("contactMessage").value = "";
+    new bootstrap.Toast(document.getElementById('successToast')).show();
+  }
+</script>
+</body>
+</html>
